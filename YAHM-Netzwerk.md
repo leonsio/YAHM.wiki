@@ -1,4 +1,4 @@
-# Komponente zur Verwaltung von Netzwerk-Bridges und Hinzufügen dieser an ein LXC Container.
+### Komponente zur Verwaltung von Netzwerk-Bridges und Hinzufügen dieser an ein LXC Container.
 
 Nach der erfolgreichen [Installation](https://github.com/leonsio/YAHM/wiki/YAHM-LXC#install) eines LXC Containers besitzt dieser keine Netzwerkkonfiguration. Diese kann durch diesen Skript aktiviert werden. Hierzu wird sofern nicht vorhanden eine neue Bridge angelegt und anschließend kann diese einem Container zugeordnet werden.
 
