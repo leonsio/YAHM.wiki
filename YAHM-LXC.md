@@ -3,6 +3,7 @@ Das Skript **yahm-lxc** wird verwendet um die CCU2 Firmware in einem LXC Contain
 Folgende Funktionen stehen zur Verfügung:
 
 **install**
+
 Es wird eine aktuelle Firmware der CCU2 von der Homematic Webseite runtergeladen und in das /var/lib/lxc Verzeichnis installiert. 
 Ebenfalls besteht die Möglichkeit mit dem Flag **-d** eine lokales Datei anzugeben, sofern ein Download aus dem Internet nicht möglich ist. In diesem Fall wird die Versionsnummer, die im weiteren Verlauf für das Patchen der Firmware verwendet wird, auf die Nummer 2.17.15 gesetzt, sofern es nicht möglich ist diese anhand der Installation zu bestimmen.
 
