@@ -17,7 +17,6 @@ Alle Skripte fangen grundsätzlich mit **yahm-** an, anschließend erfolgt die A
 
 ```
 yahm-ctl [FLAG] COMMAND
-
 ```
 
 ## FLAGS
@@ -29,7 +28,6 @@ Diese Flags gelten in jeder Anwendung
 -n          - Benutzerdefinierte Name des LXC Containers
 -f          - Kein Anhalten bei Fehlern, bzw. ignorieren von Fehlern, oder Daten überschrieben
 -v          - Debug Ausgabe, es werden alle Meldungen angezeigt und nicht nur die Information 
-
 ```
 _**Hinweis**_: Sollten Sie den Namen des Containers bei der Installation ändern, müssen Sie den **-n** Flag zukünftig bei jedem Aufruf weiterer Skripte angeben.
 
