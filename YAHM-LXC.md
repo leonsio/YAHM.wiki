@@ -1,6 +1,6 @@
 Das Skript **yahm-lxc** wird verwendet um die CCU2 Firmware in einem LXC Container unter einem Debian/Raspbian Jessie ausführen zu können.
 
-`
+```
 YAHM LXC management script
 
 Usage Example: 
@@ -18,7 +18,7 @@ Commands:
 install     - Create new lxc instance with actual ccu2 image.
 update      - Updates lxc instance to the actual version.
 remove      - Removes lxc instance.
-`
+```
 
 Folgende Funktionen stehen zur Verfügung:
 
