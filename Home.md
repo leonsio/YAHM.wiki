@@ -60,3 +60,7 @@ update      - Update YAHM installation
 ```
 _**Hinweis**_: YAHM kann die jeweils aktuelle Version aus dem GIT automatisch runterladen und installieren, hierfür muss **yahm-ctl update** aufgerufen werden. Es wird lediglich die YAHM Installation aktualisiert, nicht jedoch die CCU2 Firmware. Für die Aktualisierung der CCU2 Firmware siehe [LXC update](https://github.com/leonsio/YAHM/wiki/YAHM-LXC#update)
 
+
+**Fußnoten:**
+
+*1 YAHM selbst benötigt keinen Paket Manager, es wird jedoch auf den DEB Paket Manager zur Installation der Abhängigkeiten zurückgegriffen. Dies kann mit wenig Aufwand auf z.B. RPM basierte Systeme angepasst werden.
