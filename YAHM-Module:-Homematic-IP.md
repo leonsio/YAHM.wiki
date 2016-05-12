@@ -5,3 +5,46 @@ Für die Unterstützung von Homematic-IP müssen diese Kernel-Module auf dem Rap
 
 **Sobald diese Probleme behoben sind, wird die Unterstützung für Homematic-IP nachgereicht**
 
+## Deinstallation Homematic IP
+Zum aktuellen Zeitpunkt kann lediglich die Unterstützung für Homematic-IP soweit minimiert werden, so dass in der CCU2 GUI keine Fehlermeldungen erscheinen.
+
+Die nachfolgenden Schritte werden durch das Homematic-IP Modul automatisch durchgeführt.
+
+### Anpassung InterfacesList.xml
+In der Datei werden alle "Ports" definiert. über die die GUI Informationen zu den jeweiligen Geräten findet, dies sind unter anderem BidCos-RF (Funk Komponenten Homematic), HmIP-RF (Homematic-IP), CUxD und VirtualDevices (Geräte Gruppen).
+
+Damit in der GUI die HmIP-RF Fehlermeldung nicht erscheint müssen aus der Datei die jeweiligen Einträge entfernet werden
+
+```xml
+<?xml version="1.0" encoding="utf-8" ?> 
+<interfaces v="1.0">
+	<ipc>
+	 	<name>BidCos-RF</name>
+	 	<url>xmlrpc_bin://127.0.0.1:2001</url> 
+	 	<info>BidCos-RF</info> 
+	</ipc>
+	<ipc>
+	 	<name>HmIP-RF</name>
+	 	<url>xmlrpc://127.0.0.1:2010</url> 
+	 	<info>HmIP-RF</info> 
+	</ipc>
+	<ipc>
+	 	<name>CUxD</name>
+	 	<url>xmlrpc_bin://127.0.0.1:8701</url> 
+	 	<info>CUxD</info> 
+	</ipc>
+</interfaces>
+```
+In diesem Fall werden folgende Zeilen entfernet.
+```
+    <ipc>
+        <name>HmIP-RF</name>
+        <url>xmlrpc://127.0.0.1:2010</url> 
+        <info>HmIP-RF</info> 
+    </ipc>
+````
+
+### Wiederherstellung HMServer.jar
+Da in der aktuellen Firmware lediglich HMIPServer.jar Datei vorhanden ist, welche die Unterstützung für die virtuellen Gruppen der Homematic-IP mitbringt und mangels Kernel-Module nicht ordentlich beim Start geladen werden kann. Erscheint bei einigen Benutzer die virtuelle Gruppen einsetzen entsprechende Fehlermeldung.
+
+Um die HMServer.jar zu wiederherstellen, wir diese aus dem OCCU Repository geladen und anschließend werden in der Start/Stop Datei **/etc/init.d/S62HMServer** alle Einträge von HMIPServer.jar auf HMServer.jar geändert
