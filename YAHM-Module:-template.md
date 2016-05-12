@@ -3,7 +3,7 @@ Dies ist ein Dummy Modul als Beispiel für weitere Module
 die Variable _**description**_ muss vorhanden sein und wird von YAHM ausgewertet, die Methoden **_module_install** und **_module_remove** werden durch YAHM bei der Installation bzw. der Deinstallation des Moduls aufgerufen.
 Innerhalb des Moduls stehen diverse Variablen zur Verfügung, diese sind in dem unten angegebenen Beispiel zu finden
 
-```
+```bash
 #!/bin/bash
 #
 # Template for new Modules
