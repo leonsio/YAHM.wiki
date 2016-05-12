@@ -6,5 +6,6 @@ Es besteht die Möglichkeit die CCU2 Daten zu YAHM zu migrieren, folgende Schrit
 4. Sofern gewünscht/vorhanden Raspberry Pi Funkmodul aktivieren: **yahm-module -m hm-mod-rpi-pcb enable**
 5. CCU2 Backup unter YAHM einspielen
 6. Homematic-IP deaktivieren: **yahm-module -f -m homematic-ip disable**
+7. Sofern LAN Gateways verwendet werden,wird empfohlen unter **EINSTELLUNGEN - SYSTEMSTEUERUNG - LAN GATEWAY**  die Zuordnung der Geräte zu überprüfen
 
 Anschließend sollte alle Geräte unter der Kontrolle von YAHM funktionieren. 
