@@ -33,4 +33,9 @@ Anschließend muss die Datei entsprechend angepasst werden, damit diese in einem
 
 **update**
 
+Es besteht die Möglichkeit mit Hilfe von YAHM ein Update auf die jeweils aktuelle Version der CCU2 zu wechseln.
+Im Zuge des Update wird ein Backup der aktuellen Konfiguration (LXC und der CCU2 Daten) vorgenommen. Die vorhandene LXC Instanz wird gelöscht und anschließend eine aktuelle Version der CCU2 installiert (siehe **install**). Nach einer erfolgreichen Installation wird ein Restore Skript ausgeführt, welches die zuvor gesicherten Daten wiederherstellt.
+
 **remove**
+
+Diese Funktion entfernt das LXC Container restlos von dem Dateisystem, ein Backup wird _**NICHT**_ vorgenommen
