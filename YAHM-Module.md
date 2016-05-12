@@ -1,4 +1,6 @@
-Beschreibung folgt
+Diese Komponente verwaltet die verschiedene Module von YAHM. Mit der Eingabe eines Flags **-m** wird das jeweilige Modul angegeben, gefolgt von der gewünschten Operation (enable|disable)
+
+Für jeden installierten Modul wird ein Eintrag unter _**/var/lib/lxc/{LXC Container Name}/.modules**_ angelegt, bzw. bei der Deinstallation entfernt.
 
 ```
 YAHM modules management script
@@ -20,3 +22,25 @@ disable     - Disable module
 available   - Show available modules
 installed   - Show installed modules
 ```
+
+## available
+Gibt eine Liste aller vorhandenen Module an, aktuell werden folgende Module mitgeliefert:
+
+* [hm-lan-fake-gw](https://github.com/leonsio/YAHM/wiki/YAHM-Module:-HM-FAKE-LAN-GW) - Einrichtung des Raspi-Funkmoduls als Homematic Lan Gateway
+* [hm-mod-rpi-pcb](https://github.com/leonsio/YAHM/wiki/YAHM-Module:-HM-MOD-RPI-PCB) - Einrichtung des Raspi-Funkmoduls innerhalb des LXC Containers
+* [homematic-ip](https://github.com/leonsio/YAHM/wiki/YAHM-Module:-Homematic-IP) - Unterstützung für Homematic-IP
+
+Die weiterführenden Informationen sind bei dem jeweiligen Modul zu finden.
+
+Für die Entwicklung eigener Module wurde ein [Modul Template](https://github.com/leonsio/YAHM/wiki/YAHM-Module:-template) zur Verfügung gestellt:
+
+## installed
+Gibt eine Liste aller installierten Module an.
+
+## enable
+Installiert das jeweilige Modul, führt _module_install()_ in der Modul-Datei aus.
+Wurde die Installation ohne Fehler abgeschloßen, wird im Ordner _**/var/lib/lxc/{LXC Container Name}/.modules**_  eine leere Datei mit dem Namen des Moduls angelegt
+
+## disable
+Deinstalliert das jeweilige Modul, führt _module_remove()_ in der Modul-Datei aus.
+War die Deinstallation erfolgreich, wird aus dem Ordner _**/var/lib/lxc/{LXC Container Name}/.modules**_  die leere Datei mit dem Namen des Moduls entfernt
