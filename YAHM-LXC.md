@@ -22,7 +22,7 @@ remove      - Removes lxc instance.
 
 Folgende Funktionen stehen zur Verfügung:
 
-**install**
+#**install**
 
 Es wird eine aktuelle Firmware der CCU2 von der Homematic Webseite runtergeladen und in das /var/lib/lxc Verzeichnis installiert. 
 Ebenfalls besteht die Möglichkeit mit dem Flag **-d** eine lokales Datei anzugeben, sofern ein Download aus dem Internet nicht möglich ist. In diesem Fall wird die Versionsnummer, die im weiteren Verlauf für das Patchen der Firmware verwendet wird, auf die Nummer 2.17.15 gesetzt, sofern es nicht möglich ist diese anhand der Installation zu bestimmen.
@@ -31,11 +31,11 @@ Ein CCU2 Firmware ist ein TAR Archiv, welches das Dateisystem der CCU2 in Form e
 Anschließend muss die Datei entsprechend angepasst werden, damit diese in einem LXC Container lauffähig ist, es wird unter anderem die Unterstützung des Dateisystems in Form einer "internet" SD-Karte simuliert und Backup&Restore Funktionalität deaktiviert, da diese von YAHM übernommen wird.
 
 
-**update**
+#**update**
 
 Es besteht die Möglichkeit mit Hilfe von YAHM ein Update auf die jeweils aktuelle Version der CCU2 zu wechseln.
 Im Zuge des Update wird ein Backup der aktuellen Konfiguration (LXC und der CCU2 Daten) vorgenommen. Die vorhandene LXC Instanz wird gelöscht und anschließend eine aktuelle Version der CCU2 installiert (siehe **install**). Nach einer erfolgreichen Installation wird ein Restore Skript ausgeführt, welches die zuvor gesicherten Daten wiederherstellt.
 
-**remove**
+#**remove**
 
 Diese Funktion entfernt das LXC Container restlos von dem Dateisystem, ein Backup wird _**NICHT**_ vorgenommen
