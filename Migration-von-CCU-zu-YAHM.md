@@ -9,3 +9,5 @@ Es besteht die Möglichkeit die CCU2 Daten zu YAHM zu migrieren, folgende Schrit
 7. Sofern LAN Gateways verwendet werden,wird empfohlen unter **EINSTELLUNGEN - SYSTEMSTEUERUNG - LAN GATEWAY**  die Zuordnung der Geräte zu überprüfen
 
 Anschließend sollte alle Geräte unter der Kontrolle von YAHM funktionieren. 
+
+Diese Anleitung/Reihenfolge ist analog auf LXCCU übertragbar
