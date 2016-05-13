@@ -1,6 +1,6 @@
 Mit Hilfe dieses Moduls wird das [HM-MOD-RPI-PCB Raspberry Funkmodul](http://www.elv.de/homematic-funkmodul-fuer-raspberry-pi-bausatz.html) innerhalb des LXC Containers aktiviert.
 
-Dieses Modul wurde von dem User Leon265130 des [Homematic-Forums](http://homematic-forum.de) beigesteuert.
+Die Portierung/Anpassung dieses Modul von LXCCU wurde von dem User Leon265130 des [Homematic-Forums](http://homematic-forum.de) beigesteuert.
 
 ## Installation
 Folgende Einstellungen werden durch das YAHM Modul bei der Installation automatisch gesetzt.
