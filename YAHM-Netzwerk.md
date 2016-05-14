@@ -47,7 +47,7 @@ Bridges welche in der _**/etc/network/interfaces**_ bereits definiert, aber noch
 
 ## create_bridge 
 Möglichen Parameter:<br>
-**yahm-network** -b BRIDGE_NAME -i INTERFACE_NAME  -f -v **create_bridge**
+**yahm-network** &nbsp; -b BRIDGE_NAME &nbsp; -i INTERFACE_NAME  &nbsp; -f &nbsp; -v &nbsp; -d &nbsp; -w&nbsp;  **create_bridge**
 
 Es wird eine neue Netzwerk-Bridge angelegt. Es wird dabei geprüft ob das angegebene Interface physisch ist, oder ob es sich hierbei um ein VLAN handelt. Beides wird akzeptiert.
 
@@ -55,18 +55,18 @@ Wird eine statische IP auf dem gewählten Interface verwendet, wird versucht ein
   
 ## delete_bridge  
 Möglichen Parameter:<br>
-**yahm-network**  -f  -v  -b BRIDGE_NAME  **delete_bridge**
+**yahm-network**  &nbsp; -f &nbsp; -v &nbsp; -b BRIDGE_NAME &nbsp; -w  &nbsp; -d &nbsp;  **delete_bridge**
  
 Die angegebene Bridge wird von dem System entfernt, sofern bei der Bridge eine statische IP gefunden wurde, wird diese bei dem dazugehörigen Interface konfiguriert.
 
 ## attach_bridge  
 Möglichen Parameter:<br>
-**yahm-network**  -f  -v  -b BRIDGE_NAME  **attach_bridge**
+**yahm-network** &nbsp; -f &nbsp; -v &nbsp; -b BRIDGE_NAME &nbsp; **attach_bridge**
 
 Es wird eine Netzwerkkonfiguration bestehend aus der erstellten Bridge dem LXC Container hinzugefügt
 
 ## dettach_bridge  
 Möglichen Parameter:<br>
-**yahm-network**  -f  -v  -b BRIDGE_NAME  **dettach_bridge**
+**yahm-network** &nbsp; -f &nbsp; -v &nbsp; -b BRIDGE_NAME &nbsp; **dettach_bridge**
 
 Die gewählte Bridge wird aus der Netzwerkkonfiguration des LXC Containers entfernt
