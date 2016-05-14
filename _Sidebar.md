@@ -18,5 +18,5 @@ Test Navigation
     * Fake LAN-Gateway
   * Module erstellen
 * Migration
- * Von CCU1/2 zu YAHM
- * Von LXCCU zu YAHM
+ * [Von CCU1/2 zu YAHM](https://github.com/leonsio/YAHM/wiki/Migration-von-CCU-zu-YAHM#migration-von-ccu12-zu-yahm)
+ * [Von LXCCU zu YAHM](https://github.com/leonsio/YAHM/wiki/Migration-von-CCU-zu-YAHM#migration-von-lxccu-zu-yahm)
