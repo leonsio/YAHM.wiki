@@ -11,12 +11,12 @@
 * Backup&Restore
  * YAHM komplett
  * CCU2 Daten
-* Module
-  * Verfügbare Module
-    * Raspberry Funkmodul
-    * Homematic-IP
-    * Fake LAN-Gateway
-  * Module erstellen
-* Migration
+* [Module](https://github.com/leonsio/YAHM/wiki/YAHM-Module)
+  * [Verfügbare Module](https://github.com/leonsio/YAHM/wiki/YAHM-Module#available)
+    * [Raspberry Funkmodul](https://github.com/leonsio/YAHM/wiki/YAHM-Module:-HM-MOD-RPI-PCB)
+    * [Homematic-IP](https://github.com/leonsio/YAHM/wiki/YAHM-Module:-Homematic-IP)
+    * [Fake LAN-Gateway](https://github.com/leonsio/YAHM/wiki/YAHM-Module:-HM-FAKE-LAN-GW)
+  * [Module erstellen](https://github.com/leonsio/YAHM/wiki/YAHM-Module:-template)
+* [Migration](https://github.com/leonsio/YAHM/wiki/Migration-von-CCU-zu-YAHM)
  * [Von CCU1/2 zu YAHM](https://github.com/leonsio/YAHM/wiki/Migration-von-CCU-zu-YAHM#migration-von-ccu12-zu-yahm)
  * [Von LXCCU zu YAHM](https://github.com/leonsio/YAHM/wiki/Migration-von-CCU-zu-YAHM#migration-von-lxccu-zu-yahm)
