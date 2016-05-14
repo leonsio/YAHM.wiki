@@ -1,9 +1,9 @@
 Test Navigation
-* Startseite
-  * Allgemeines
-* Installation
- * Automatisiert
- * Manuell/Angepasst
+* [Startseite](https://github.com/leonsio/YAHM/wiki)
+  * [Allgemeines](https://github.com/leonsio/YAHM/wiki#befehlsreihenfolge)
+* [Installation](https://github.com/leonsio/YAHM/wiki/YAHM-Installation)
+ * [Automatisiert](https://github.com/leonsio/YAHM/wiki/YAHM-Installation#automatisiert)
+ * [Manuell/Angepasst](https://github.com/leonsio/YAHM/wiki/YAHM-Installation#angepasst)
 * Updates
   * YAHM
   * CCU2 Firmware
