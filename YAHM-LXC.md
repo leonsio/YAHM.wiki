@@ -24,6 +24,9 @@ Folgende Funktionen stehen zur Verfügung:
 
 #**install**
 
+Möglichen Parameter:<br>
+**yahm-lxc** -n KONTAINER_NAME -f -v -d /PFAD/ZU/FIRMWARE **install**
+
 Es wird eine aktuelle Firmware der CCU2 von der Homematic Webseite runtergeladen und in das _**/var/lib/lxc/{NAME}**_ Verzeichnis installiert. 
 Ebenfalls besteht die Möglichkeit mit dem Flag **-d** eine lokale Datei anzugeben, sofern ein Download aus dem Internet nicht möglich ist. In diesem Fall wird die Versionsnummer, die im weiteren Verlauf für das Patchen der Firmware verwendet wird, auf die Nummer 2.17.16 gesetzt, sofern es nicht möglich ist diese anhand der Installation zu bestimmen.
 
@@ -34,9 +37,15 @@ Die Konfiguration des LXC Containers befindet sich in der Datei _**/var/lib/lxc/
 
 #**update**
 
+Möglichen Parameter:<br>
+**yahm-lxc** -n KONTAINER_NAME -f -v -d /PFAD/ZU/FIRMWARE **update**
+
 Es besteht die Möglichkeit mit Hilfe von YAHM ein Update auf die jeweils aktuelle Version der CCU2 zu wechseln.
 Im Zuge des Update wird ein Backup der aktuellen Konfiguration (LXC und der CCU2 Daten) vorgenommen. Die vorhandene LXC Instanz wird gelöscht und anschließend eine aktuelle Version der CCU2 installiert (siehe **install**). Nach einer erfolgreichen Installation wird ein Restore Skript ausgeführt, welches die zuvor gesicherten Daten wiederherstellt.
 
 #**remove**
+
+Möglichen Parameter:<br>
+**yahm-lxc** -n KONTAINER_NAME -f -v **remove**
 
 Diese Funktion entfernt das LXC Container restlos von dem Dateisystem, ein Backup wird _**NICHT**_ vorgenommen
