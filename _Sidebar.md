@@ -6,9 +6,9 @@
  * [Manuell/Angepasst](https://github.com/leonsio/YAHM/wiki/YAHM-Installation#angepasst)
 * Updates
   * YAHM
-  * CCU2 Firmware
-* Netzwerk
-* Backup&Restore
+  * [CCU2 Firmware](https://github.com/leonsio/YAHM/wiki/YAHM-LXC#update)
+* [Netzwerk](https://github.com/leonsio/YAHM/wiki/YAHM-Netzwerk)
+* [Backup&Restore](https://github.com/leonsio/YAHM/wiki/YAHM-Backup)
  * YAHM komplett
  * CCU2 Daten
 * [Module](https://github.com/leonsio/YAHM/wiki/YAHM-Module)
