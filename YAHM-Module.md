@@ -24,6 +24,9 @@ installed   - Show installed modules
 ```
 
 ## available
+Möglichen Parameter:<br>
+**yahm-module available**
+
 Gibt eine Liste aller vorhandenen Module an, aktuell werden folgende Module mitgeliefert:
 
 * [hm-lan-fake-gw](https://github.com/leonsio/YAHM/wiki/YAHM-Module:-HM-FAKE-LAN-GW) - Einrichtung des Raspi-Funkmoduls als Homematic Lan Gateway
@@ -35,12 +38,21 @@ Die weiterführenden Informationen sind bei dem jeweiligen Modul zu finden.
 Für die Entwicklung eigener Module wurde ein [Modul Template](https://github.com/leonsio/YAHM/wiki/YAHM-Module:-template) zur Verfügung gestellt:
 
 ## installed
+Möglichen Parameter:<br>
+**yahm-module installed**
+
 Gibt eine Liste aller installierten Module an.
 
 ## enable
+Möglichen Parameter:<br>
+**yahm-module -m MODULNAME -f -v enable**
+
 Installiert das jeweilige Modul, führt _module_install()_ in der Modul-Datei aus.
 Wurde die Installation ohne Fehler abgeschloßen, wird im Ordner _**/var/lib/lxc/{LXC Container Name}/.modules**_  eine leere Datei mit dem Namen des Moduls angelegt
 
 ## disable
+Möglichen Parameter:<br>
+**yahm-module -m MODULNAME -f -v disable**
+
 Deinstalliert das jeweilige Modul, führt _module_remove()_ in der Modul-Datei aus.
 War die Deinstallation erfolgreich, wird aus dem Ordner _**/var/lib/lxc/{LXC Container Name}/.modules**_  die leere Datei mit dem Namen des Moduls entfernt
