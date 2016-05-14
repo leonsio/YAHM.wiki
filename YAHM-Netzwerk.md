@@ -61,12 +61,12 @@ Die angegebene Bridge wird von dem System entfernt, sofern bei der Bridge eine s
 
 ## attach_bridge  
 Möglichen Parameter:<br>
-**yahm-network** &nbsp; -f &nbsp; -v &nbsp; -b BRIDGE_NAME &nbsp; **attach_bridge**
+**yahm-network** &nbsp; -f &nbsp; -v &nbsp; -b BRIDGE_NAME &nbsp; -n &nbsp; KONTAINER_NAME &nbsp; **attach_bridge**
 
 Es wird eine Netzwerkkonfiguration bestehend aus der erstellten Bridge dem LXC Container hinzugefügt
 
 ## dettach_bridge  
 Möglichen Parameter:<br>
-**yahm-network** &nbsp; -f &nbsp; -v &nbsp; -b BRIDGE_NAME &nbsp; **dettach_bridge**
+**yahm-network** &nbsp; -f &nbsp; -v &nbsp; -b BRIDGE_NAME &nbsp; -n &nbsp; KONTAINER_NAME &nbsp;  **dettach_bridge**
 
 Die gewählte Bridge wird aus der Netzwerkkonfiguration des LXC Containers entfernt
