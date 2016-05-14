@@ -38,20 +38,35 @@ dettach_bridge  -  Remove a bridge form LXC container
 show_bridge     -  Show system bridges
 ```
 
-## show_bridge     
+## show_bridge   
+Möglichen Parameter:<br>
+**yahm-network show_bridge**
+  
 Zeigt eine Liste aller aktiven Bridges auf dem System. Die Ausgabe entspricht dem Output von **brctl show**
 Bridges welche in der _**/etc/network/interfaces**_ bereits definiert, aber noch nicht geladen wurden, werden **NICHT** angezeigt
 
 ## create_bridge 
+Möglichen Parameter:<br>
+**yahm-network** -b BRIDGE_NAME -i INTERFACE_NAME  -f -v **create_bridge**
+
 Es wird eine neue Netzwerk-Bridge angelegt. Es wird dabei geprüft ob das angegebene Interface physisch ist, oder ob es sich hierbei um ein VLAN handelt. Beides wird akzeptiert.
 
 Wird eine statische IP auf dem gewählten Interface verwendet, wird versucht eine Bridge mit der statischen IP des Interfaces zu konfigurieren, alternativ wird eine Bridge mit der Option für DHCP aktiviert.
   
-## delete_bridge   
+## delete_bridge  
+Möglichen Parameter:<br>
+**yahm-network**  -f  -v  -b BRIDGE_NAME  **delete_bridge**
+ 
 Die angegebene Bridge wird von dem System entfernt, sofern bei der Bridge eine statische IP gefunden wurde, wird diese bei dem dazugehörigen Interface konfiguriert.
 
 ## attach_bridge  
+Möglichen Parameter:<br>
+**yahm-network**  -f  -v  -b BRIDGE_NAME  **attach_bridge**
+
 Es wird eine Netzwerkkonfiguration bestehend aus der erstellten Bridge dem LXC Container hinzugefügt
 
 ## dettach_bridge  
+Möglichen Parameter:<br>
+**yahm-network**  -f  -v  -b BRIDGE_NAME  **dettach_bridge**
+
 Die gewählte Bridge wird aus der Netzwerkkonfiguration des LXC Containers entfernt
