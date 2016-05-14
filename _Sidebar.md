@@ -4,6 +4,9 @@ Test Navigation
 * Installation
  * Automatisiert
  * Manuell/Angepasst
+* Updates
+  * YAHM
+  * CCU2 Firmware
 * Netzwerk
 * Backup&Restore
  * YAHM komplett
