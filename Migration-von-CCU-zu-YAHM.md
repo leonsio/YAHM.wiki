@@ -12,6 +12,7 @@ Es besteht die Möglichkeit die CCU2 Daten zu YAHM zu migrieren, folgende Schrit
 Anschließend sollte alle Geräte unter der Kontrolle von YAHM funktionieren. 
 
 # Migration von LXCCU zu YAHM
+Die Migration von LXCCU zu YAHM setzt voraus, dass LXCCU und YAHM auf dem selben System laufen. Sofern die Anwendungen auf unterschiedlichen Systemen laufen, bitte befolgen Sie die Schritte der Migration von CCU2->YAHM.
 
 
 1. Erstellen Sie Backup innerhalb der LXCCU (CCU2 GUI)
