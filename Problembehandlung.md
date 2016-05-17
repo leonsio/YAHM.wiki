@@ -15,7 +15,7 @@ sudo yahm-module -f -m homematic-ip disable
 Beim Klick auf die Seite allgemeine Einstellungen wird das Hintergrund ausgegraut, es öffnet sich jedoch kein Dialog.
 
 **Lösung**
-Dieser Fehler kommt, beim fehlerhaften Download der HMServer.jar Datei im Zuge von der Deaktivierung der Homematic-IP Funktion. Diese Datei befindet sich im Ordner /opt/HMServer und muss ca 9.2 MB groß sein. Die aktuelle Version befindet sich im [OCCU Repository](https://github.com/eq-3/occu/blob/master/HMserver/opt/HMServer/HMServer.jar) (bzw. [Download-Link](https://github.com/eq-3/occu/raw/master/HMserver/opt/HMServer/HMServer.jar)
+Dieser Fehler kommt, beim fehlerhaften Download der HMServer.jar Datei im Zuge von der Deaktivierung der Homematic-IP Funktion. Diese Datei befindet sich im Ordner /opt/HMServer und muss ca 9.2 MB groß sein. Die aktuelle Version befindet sich im [OCCU Repository](https://github.com/eq-3/occu/blob/master/HMserver/opt/HMServer/HMServer.jar) (bzw. [Download-Link](https://github.com/eq-3/occu/raw/master/HMserver/opt/HMServer/HMServer.jar))
 
 
 ### Funkmodul funktioniert nicht unter CCU2
