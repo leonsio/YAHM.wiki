@@ -21,3 +21,4 @@
 * [Migration](https://github.com/leonsio/YAHM/wiki/Migration-von-CCU-zu-YAHM)
  * [Von CCU1/2 zu YAHM](https://github.com/leonsio/YAHM/wiki/Migration-von-CCU-zu-YAHM#migration-von-ccu12-zu-yahm)
  * [Von LXCCU zu YAHM](https://github.com/leonsio/YAHM/wiki/Migration-von-CCU-zu-YAHM#migration-von-lxccu-zu-yahm)
+* [Probleme und Lösungen](https://github.com/leonsio/YAHM/wiki/Problembehandlung)
