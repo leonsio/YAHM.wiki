@@ -1,4 +1,5 @@
 ## Installation:
+Bitte beachten Sie die Hinweise bzw. verfügbaren [Module](https://github.com/leonsio/YAHM/wiki/YAHM-Module#available) wie z.B. [Das Raspberry Pi Funkmodul](https://github.com/leonsio/YAHM/wiki/YAHM-Module:-HM-MOD-RPI-PCB). Die Module müssen nach der Installation manuell aktiviert werden.
 
 ### Automatisiert: 
 Es wird automatisch ein aktuelles CCU2 Image installiert und das Netzwerk konfiguriert. Diese Installation ist für wenig erfahrene Benutzer auf einem frischen minimalen Debian/Raspbian empfehlenswert.  Die frisch installierte CCU2 wird eine IP per DHCP abrufen, diese kann durch **sudo yahm-ctl info** nach dem Start des Kontainers angezeigt werden.
