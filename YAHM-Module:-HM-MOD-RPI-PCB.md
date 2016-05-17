@@ -9,10 +9,10 @@ Die serielle Konsole im Raspbian muss deaktiviert wird, damit diese für das Mod
 
 Hierzu werden in der Datei _**/boot/cmdline.txt**_ alle Einträge mit den Werten: _**console=serial0**_  oder _**console=ttyAMA0**_ entfernt
 
-### Deaktivierung Bluetooth (Rpi3)
-Sollte ein Raspberry 3 gefunden werden, muss zusätzlich Bluetooth deaktiviert werden, da dieser die gleichen GPIO Pins verwendet, wie das Raspberry Funkmodul.
+### Anpassung Bluetooth (Rpi3)
+Sollte ein Raspberry 3 gefunden werden, muss zusätzlich Bluetooth angepasst werden, da dieser die gleichen GPIO Pins verwendet, wie das Raspberry Funkmodul.
 
-Zur Deaktivierung des BT Moduls wird ein so genanntes _**pi3-miniuart-bt-overlay**_ für Kernel < 4.1 bzw. _**pi3-miniuart-bt**_ für Kernel > 4.1  Overlay in die Datei _**/boot/config.txt**_ eingetragen, damit beim Start die GPIO Pins des BT Module von Raspberry 3 anders belegt werden und für das Modul zur Verfügung stehen.
+Zur Anpassung des BT Moduls wird ein so genanntes Overlay _**pi3-miniuart-bt-overlay**_ für Kernel < 4.1 bzw. _**pi3-miniuart-bt**_ für Kernel > 4.1 in die Datei _**/boot/config.txt**_ eingetragen, damit beim Start die GPIO Pins des BT Module von Raspberry 3 anders belegt werden und für das Modul zur Verfügung stehen.
 
 ### Anlegen Geräte und Sym-Links im LXC Container (LXC)
 Damit das Funk-Modul innerhalb des LXC Containers funktioniert, müssen hierfür einige Geräte angelegt werden. Zusätzlich zur Kompatibilität mit den CCU2 Backups werden einige Symlinks angelegt, die die Hardware der CCU2 nachbilden.
