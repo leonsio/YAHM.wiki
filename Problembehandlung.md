@@ -1,5 +1,15 @@
 # Übersicht aktuell bekannter Probleme und Lösungen
 
+### Fehlermeldung: VirtualDevices und HmIP-RF nicht erreichbar
+**Problem** Nach dem Start der GUI kommt nach einiger Zeit die Fehlermeldung dass VirtualDevices bzw. HmIP-RF Dienst nicht erreichbar wäre.
+
+**Lösung**
+Diese Dienste wurde in der Firmware ab 2.17.x mit der Unterstützung von Homematic-IP eingefügt, welche von YAHM zum aktuellen Zeitpunkt nicht unterstützt wird. Deswegen ist es notwendig den Dienst Homematic-IP im YAHM zu deaktivieren.
+
+```
+sudo yahm-module -f -m homematic-ip disable
+```
+
 ### "Allgemeine Einstellungen" lässt sich nicht öffnen
 **Problem** 
 Beim Klick auf die Seite allgemeine Einstellungen wird das Hintergrund ausgegraut, es öffnet sich jedoch kein Dialog.
