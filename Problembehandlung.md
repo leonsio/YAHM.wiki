@@ -26,4 +26,4 @@ Das Funkmodul funktioniert nach der Installation nicht, bzw. lässt sich nicht b
 Im Zuge der Installation von dem Funkmodul (in CCU2 oder als Fake-GW) wird die serielle Konsole von Raspberry Pi abgeschaltet. Es kann jedoch zu Problemen kommen, wenn die serielle Konsole vorher per **raspi-config* abgeschaltet wurde.
 
 ### Quickinstall bricht ab, wo fine ich die Logs?
-Alle Logs die im Zuge von **quickinstall* generiert werden, befinden sich unter _**/var/log/yahm/**_ Verzeichnis, getrennt nach dem jeweiligen Gebiet.
+Alle Logs die im Zuge von **quickinstall** generiert werden, befinden sich unter _**/var/log/yahm/**_ Verzeichnis, getrennt nach dem jeweiligen Gebiet.
