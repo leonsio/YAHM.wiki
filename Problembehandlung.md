@@ -22,5 +22,5 @@ Dieser Fehler kommt, beim fehlerhaften Download der HMServer.jar Datei im Zuge v
 **Problem** 
 Das Funkmodul funktioniert nach der Installation nicht, bzw. lässt sich nicht bedienen. Es kommt Fehlermeldung BidCos-RF nicht erreichbar.
 
-**Lösung*
+**Lösung**
 Im Zuge der Installation von dem Funkmodul (in CCU2 oder als Fake-GW) wird die serielle Konsole von Raspberry Pi abgeschaltet. Es kann jedoch zu Problemen kommen, wenn die serielle Konsole vorher per **raspi-config* abgeschaltet wurde.
