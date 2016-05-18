@@ -27,3 +27,6 @@ Im Zuge der Installation von dem Funkmodul (in CCU2 oder als Fake-GW) wird die s
 
 ### Quickinstall bricht ab, wo fine ich die Logs?
 Alle Logs die im Zuge von **quickinstall** generiert werden, befinden sich unter _**/var/log/yahm/**_ Verzeichnis, getrennt nach dem jeweiligen Gebiet.
+
+### Wo finde ich die Boot Logs/Meldungen
+Alle Boot-Logs befinden sich im _**/var/log/yahm/**_ Verzeichnis in der Datei {NAME}_console.log. wobei {NAME} für den Namen des Containers steht (-n Flag)
