@@ -16,7 +16,7 @@ Anschließend sollte alle Geräte unter der Kontrolle von YAHM funktionieren.
 
 
 1. Erstellen Sie Backup innerhalb der LXCCU (CCU2 GUI)
-2. Fahren Sie LXCCU runter **lxc-stop -k -n lxccu** und stellen Sie sicher dass diese nicht automatisch gestartet wird. (alternativ entfernen Sie /var/lib/lxc/lxccu Verzeichnis)
+2. Fahren Sie LXCCU runter **lxc-stop -n lxccu** und stellen Sie sicher dass diese nicht automatisch gestartet wird. (alternativ entfernen Sie /var/lib/lxc/lxccu Verzeichnis)
 3. Debian auf Jessie aktualisieren (apt-get update && apt-get dist-upgrade)
 4. Bitte wählen Sie **manuelle/angepasste** Installation von YAHM
 5. Installieren ausschließlich LXC Kontainer mit **sudo yahm-lxc install**
