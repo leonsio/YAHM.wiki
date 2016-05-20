@@ -26,7 +26,7 @@ Folgende Funktionen stehen zur Verfügung:
 #**install**
 
 Möglichen Parameter:<br>
-**yahm-lxc** &nbsp; -n &nbsp; KONTAINER_NAME &nbsp; -f &nbsp; -v &nbsp; -d &nbsp; /PFAD/ZU/FIRMWARE &nbsp; **install**
+**yahm-lxc** &nbsp; -b &nbsp; VERSION &nbsp; -n &nbsp; KONTAINER_NAME &nbsp; -f &nbsp; -v &nbsp; -d &nbsp; /PFAD/ZU/FIRMWARE &nbsp; **install**
 
 Es wird eine aktuelle Firmware der CCU2 von der Homematic Webseite runtergeladen und in das _**/var/lib/lxc/{NAME}**_ Verzeichnis installiert.
 
