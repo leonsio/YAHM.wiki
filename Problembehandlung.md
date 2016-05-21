@@ -30,3 +30,6 @@ Alle Logs die im Zuge von **quickinstall** generiert werden, befinden sich unter
 
 ### Wo finde ich die Boot Logs/Meldungen
 Alle Boot-Logs befinden sich im _**/var/log/yahm/**_ Verzeichnis in der Datei {NAME}_console.log. wobei {NAME} für den Namen des Containers steht (-n Flag)
+
+### Nach apt-get upgrade funktioniert Funkmodul nicht mehr und /dev/ttyAMA0 ist verschwunden
+in /boot/config folgenden Eintrag hinzufügen, bzw. anpassen **enable_uart=1**
