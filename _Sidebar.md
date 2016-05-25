@@ -17,6 +17,7 @@
     * [Raspberry Funkmodul](https://github.com/leonsio/YAHM/wiki/YAHM-Module:-HM-MOD-RPI-PCB)
     * [Homematic-IP](https://github.com/leonsio/YAHM/wiki/YAHM-Module:-Homematic-IP)
     * [Fake LAN-Gateway](https://github.com/leonsio/YAHM/wiki/YAHM-Module:-HM-FAKE-LAN-GW)
+    * [MeinHomematic](https://github.com/leonsio/YAHM/wiki/YAHM-Module:-MeinHomematic)
   * [Module erstellen](https://github.com/leonsio/YAHM/wiki/YAHM-Module:-template)
 * [Migration](https://github.com/leonsio/YAHM/wiki/Migration-von-CCU-zu-YAHM)
  * [Von CCU1/2 zu YAHM](https://github.com/leonsio/YAHM/wiki/Migration-von-CCU-zu-YAHM#migration-von-ccu12-zu-yahm)
