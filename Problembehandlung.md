@@ -69,7 +69,8 @@ Unter Systemeinstellungen/LAN Gateway wird kein Status angezeigt; Beim Klick auf
 
 **Lösung** In der Version 2.19.9 ggf. in Verbindung mit CuxD und HS485 existiert ein Bug, bei dem die Datei /etc/config/InterfacesList.xml nur noch ein Eintrag für CuxD besitzt.
 
-Die genauen Hintergründe des Problems sind noch nicht erforscht, es existiert jedoch eine einfache Lösung des Problems, folgende Dateien müssen mit dem nachfolgendem Inhalt gefüllt werden.
+Die genauen Hintergründe des Problems sind noch nicht erforscht, es existiert jedoch eine einfache Lösung des Problems, folgende Dateien müssen mit dem nachfolgendem Inhalt gefüllt werden. (Auf der CCU2 Konsole (**yahm-ctl join** oder nach dem Login per SSH auf die CCU2))
+
 
 **/etc/config_templates/InterfacesList.xml** <br>
 **/etc/config/InterfacesList.xml**
