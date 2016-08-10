@@ -59,6 +59,7 @@ Commands:
 start       - Starting LXC container
 stop        - Stopping LXC container
 info        - Show LXC information (IP)
+restart     - Restarting LXC container
 join        - Enter LXC console
 update      - Update YAHM installation
 ```
