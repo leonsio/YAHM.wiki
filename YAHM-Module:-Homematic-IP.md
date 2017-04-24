@@ -1,12 +1,12 @@
-Ab dem Release der CCU2 Firmware Version 2.15.x wurde in der CCU2 die Unterstützung für Homematic-IP Produktlinie eingebaut. Hierfür waren erhebliche Änderungen an der Funkschnittstelle der CCU2 in Form eine [Dual-Stacks](https://raw.githubusercontent.com/eq-3/occu/master/KernelDrivers/Dual_Protocol_Linux_Drivers.pdf) notwendig.
+Ab dem Release der CCU2 Firmware Version 2.15.x wurde in der CCU2 die Unterstützung für Homematic-IP Produktlinie eingebaut. Hierfür waren erhebliche Änderungen an der Funkschnittstelle der CCU2 in Form eines [Dual-Stacks](https://raw.githubusercontent.com/eq-3/occu/master/KernelDrivers/Dual_Protocol_Linux_Drivers.pdf) notwendig.
 Diese Änderungen wurden zum Einem in Form zusätzlicher Kernel Module implementiert, die mehrere weitere Geräte im DEVFS der CCU2 (mxs_auart_raw.0, eq3loop) anlegen. Zum Anderen wurde die Software, insbesondere die Unterstützung der virtuellen Gruppen für Homematic-IP angepasst (HMServer -> HMIPServer).
 
-Für die Unterstützung von Homematic-IP müssen diese Kernel-Module auf dem Rapsbian neu kompiliert werden, was aktuell nur bedingt erfolgreich verläuft. (Siehe [issue #33 eq-3/occu](https://github.com/eq-3/occu/issues/33))
+Für die Unterstützung von Homematic-IP müssen diese Kernel-Module auf dem Rapsbian neu kompiliert werden. Zusätzlich muss das aktuelle Kernel für Raspberry Pi ohne den PL011 UART Treibers kompiliert werden, da dieser die Ausführung der Module verhindert.
 
-**Sobald diese Probleme behoben sind, wird die Unterstützung für Homematic-IP nachgereicht**
+**Hinweis** Da die Treiber für jede Plattform angepasst werden müssen, wird aktuell nur das Raspberry Pi System unterstützt
 
 ## Deinstallation Homematic IP
-Zum aktuellen Zeitpunkt kann lediglich die Unterstützung für Homematic-IP soweit minimiert werden, so dass in der CCU2 GUI keine Fehlermeldungen erscheinen.
+Falls es kein Bedarf an der Homematic-IP Unterstützung besteht. kann lediglich die Unterstützung für Homematic-IP durch die CCU2 Firmware soweit minimiert werden, so dass in der CCU2 GUI keine Fehlermeldungen erscheinen.
 
 Die nachfolgenden Schritte werden durch das Homematic-IP Modul automatisch durchgeführt.
 
@@ -46,8 +46,10 @@ In diesem Fall werden folgende Zeilen entfernet.
 
 ### Wiederherstellung HMServer.jar
 
-HINWEIS Für Firnware zwischen 2.15.5 und 2.17.16
+**HINWEIS** Für Firnware zwischen 2.15.5 und 2.17.16
 
-Da in der aktuellen Firmware lediglich HMIPServer.jar Datei vorhanden ist, welche die Unterstützung für die virtuellen Gruppen der Homematic-IP mitbringt und mangels Kernel-Module nicht ordentlich beim Start geladen werden kann. Erscheint bei einigen Benutzer die virtuelle Gruppen einsetzen entsprechende Fehlermeldung.
+Da in den oben genannten Firmware lediglich HMIPServer.jar Datei vorhanden ist, welche die Unterstützung für die virtuellen Gruppen der Homematic-IP mitbringt und mangels Kernel-Module nicht ordentlich beim Start geladen werden kann. Erscheint bei einigen Benutzer die virtuelle Gruppen einsetzen entsprechende Fehlermeldung.
 
 Um die HMServer.jar zu wiederherstellen, wir diese aus dem OCCU Repository geladen und anschließend werden in der Start/Stop Datei **/etc/init.d/S62HMServer** alle Einträge von HMIPServer.jar auf HMServer.jar geändert
+
+Für alle nachfolgende Firmwares ist dies nicht länger notwendig.
