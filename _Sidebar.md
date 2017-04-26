@@ -5,7 +5,7 @@
    * [Automatisiert](https://github.com/leonsio/YAHM/wiki/YAHM-Installation#automatisiert)
    * [Manuell/Angepasst](https://github.com/leonsio/YAHM/wiki/YAHM-Installation#angepasst)
 * Updates
-   * [YAHM] (https://github.com/leonsio/YAHM/wiki#steuerungsmodul)
+   * [YAHM](https://github.com/leonsio/YAHM/wiki#steuerungsmodul)
    * [CCU2 Firmware](https://github.com/leonsio/YAHM/wiki/YAHM-LXC#update)
 * [Netzwerk](https://github.com/leonsio/YAHM/wiki/YAHM-Netzwerk)
 * [LXC Kontainer Verwaltung](https://github.com/leonsio/YAHM/wiki/YAHM-LXC)
