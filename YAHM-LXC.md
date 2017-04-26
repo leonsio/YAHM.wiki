@@ -39,7 +39,7 @@ Anschließend muss die Datei entsprechend angepasst werden, damit diese in einem
 
 Die Konfiguration des LXC Containers befindet sich in der Datei _**/var/lib/lxc/{NAME}/config**_, das Dateisystem der CCU2 ist unter _**/var/lib/lxc/{NAME}/root**_ zu finden.
 
-##**update**
+## **update**
 
 Möglichen Parameter:<br>
 **yahm-lxc** &nbsp; -n &nbsp; KONTAINER_NAME &nbsp; -f &nbsp; -v &nbsp; -d &nbsp; /PFAD/ZU/FIRMWARE &nbsp; **update**
@@ -47,7 +47,7 @@ Möglichen Parameter:<br>
 Es besteht die Möglichkeit mit Hilfe von YAHM ein Update auf die jeweils aktuelle Version der CCU2 zu wechseln.
 Im Zuge des Update wird ein Backup der aktuellen Konfiguration (LXC und der CCU2 Daten) vorgenommen. Die vorhandene LXC Instanz wird gelöscht und anschließend eine aktuelle Version der CCU2 installiert (siehe **install**). Nach einer erfolgreichen Installation wird ein Restore Skript ausgeführt, welches die zuvor gesicherten Daten wiederherstellt.
 
-##**remove**
+## **remove**
 
 Möglichen Parameter:<br>
 **yahm-lxc** &nbsp; -n &nbsp; KONTAINER_NAME &nbsp; -f &nbsp; -v &nbsp; **remove**
