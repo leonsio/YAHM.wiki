@@ -23,7 +23,7 @@ remove      - Removes lxc instance.
 
 Folgende Funktionen stehen zur Verfügung:
 
-##**install**
+# **install**
 
 Möglichen Parameter:<br>
 **yahm-lxc** &nbsp; -b &nbsp; VERSION &nbsp; -n &nbsp; KONTAINER_NAME &nbsp; -f &nbsp; -v &nbsp; -d &nbsp; /PFAD/ZU/FIRMWARE &nbsp; **install**
