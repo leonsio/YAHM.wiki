@@ -1,5 +1,6 @@
 # Übersicht aktuell bekannter Probleme und Lösungen
 
+* [Nach einer Neuinstallation wird mein Funkmodul nicht erkannt](#nach-einer-neuinstallation-wird-mein-funkmodul-nicht-erkannt)
 * [Fehlermeldung: VirtualDevices und HmIP-RF nicht erreichbar](#fehlermeldung-virtualdevices-und-hmip-rf-nicht-erreichbar)
 * ["Allgemeine Einstellungen" lässt sich nicht öffnen](#allgemeine-einstellungen-lässt-sich-nicht-öffnen)
 * ["Zentralen-Wartung" lässt sich nicht öffnen](#zentralen-wartung-lässt-sich-nicht-öffnen)
