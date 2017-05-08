@@ -12,6 +12,7 @@
 
 ### Nach einer Neuinstallation wird mein Funkmodul nicht erkannt
 **Ursache**: Sie haben wahrscheinlich vorher Homematic-IP Modul aktiviert, bzw. hatte RaspberryMatic auf dem Raspi betrieben. Dadurch wurde die FW des Moduls auf die Version 2.x.x aktualisiert (mit Homematic-IP Support).
+
 **Lösung** Führen Sie die Installation des Funk-Moduls mit **-f** Switch aus, sowie aktivieren Sie im Anschluss das Homematic-IP Modul.
 
 ### Fehlermeldung: VirtualDevices und HmIP-RF nicht erreichbar
