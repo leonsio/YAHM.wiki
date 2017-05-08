@@ -9,6 +9,10 @@
 * [Nach apt-get upgrade funktioniert Funkmodul nicht mehr und /dev/ttyAMA0 ist verschwunden](#nach-apt-get-upgrade-funktioniert-funkmodul-nicht-mehr-und-devttyama0-ist-verschwunden)
 * [HS485 oder HM Lan Gateway zeigen kein Status an, Geräte-Einstellungen Seite ist leer](#hs485-oder-hm-lan-gateway-zeigen-kein-status-an-geräte-einstellungen-seite-ist-leer)
 
+### Nach einer Neuinstallation wird mein Funkmodul nicht erkannt
+**Ursache**: Sie haben wahrscheinlich vorher Homematic-IP Modul aktiviert, bzw. hatte RaspberryMatic auf dem Raspi betrieben. Dadurch wurde die FW des Moduls auf die Version 2.x.x aktualisiert (mit Homematic-IP Support).
+**Lösung** Führen Sie die Installation des Funk-Moduls mit **-f** Switch aus, sowie aktivieren Sie im Anschluss das Homematic-IP Modul.
+
 ### Fehlermeldung: VirtualDevices und HmIP-RF nicht erreichbar
 **Problem** Nach dem Start der GUI kommt nach einiger Zeit die Fehlermeldung dass VirtualDevices bzw. HmIP-RF Dienst nicht erreichbar wäre.
 
