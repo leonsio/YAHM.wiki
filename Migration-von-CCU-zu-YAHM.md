@@ -24,3 +24,6 @@ Anschließend sollte alle Geräte unter der Kontrolle von YAHM funktionieren.
 7. Bitte befolgen Sie die oben genannten Schritte ab dem Schritt: **4.** der CCU2->YAHM Migration
 
 Anschließend sollte alle Geräte unter der Kontrolle von YAHM funktionieren. 
+
+# Migration von RaspberryMatic zu YAHM
+Sofern Sie das gleiche Funkmodul zuvor unter RaspberryMatic verwendet haben, ist es **zwingend **erforderlich die Homematic-IP Unterstützung zu aktivieren.
