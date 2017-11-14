@@ -46,7 +46,7 @@ In diesem Fall werden folgende Zeilen entfernet.
 
 ### Wiederherstellung HMServer.jar
 
-**HINWEIS** Für Firnware zwischen 2.15.5 und 2.17.16
+**HINWEIS** Für Firmware zwischen 2.15.5 und 2.17.16
 
 Da in den oben genannten Firmware lediglich HMIPServer.jar Datei vorhanden ist, welche die Unterstützung für die virtuellen Gruppen der Homematic-IP mitbringt und mangels Kernel-Module nicht ordentlich beim Start geladen werden kann. Erscheint bei einigen Benutzer die virtuelle Gruppen einsetzen entsprechende Fehlermeldung.
 
