@@ -55,12 +55,14 @@ Flags:
 -v          - Verbose output 
 
 Commands:
-start       - Starting LXC container
-stop        - Stopping LXC container
-info        - Show LXC information (IP)
-restart     - Restarting LXC container
-join        - Enter LXC console
-update      - Update YAHM installation
+start           - Starting LXC container
+stop            - Stopping LXC container
+restart         - Restarting LXC container
+info            - Show LXC information (IP)
+join            - Enter LXC console
+update          - Update YAHM installation
+fw_update       - Update HM-MOD-RPI-PCB Firmware
+
 ```
 _**Hinweis**_: YAHM kann die jeweils aktuelle Version aus dem GIT automatisch runterladen und installieren, hierfür muss **yahm-ctl update** aufgerufen werden. Es wird lediglich die YAHM Installation aktualisiert, nicht jedoch die CCU2 Firmware. Für die Aktualisierung der CCU2 Firmware siehe [LXC update](https://github.com/leonsio/YAHM/wiki/YAHM-LXC#update)
 
