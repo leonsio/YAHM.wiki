@@ -10,7 +10,7 @@
 * [Nach apt-get upgrade funktioniert Funkmodul nicht mehr und /dev/ttyAMA0 ist verschwunden](#nach-apt-get-upgrade-funktioniert-funkmodul-nicht-mehr-und-devttyama0-ist-verschwunden)
 * [HS485 oder HM Lan Gateway zeigen kein Status an, Geräte-Einstellungen Seite ist leer](#hs485-oder-hm-lan-gateway-zeigen-kein-status-an-geräte-einstellungen-seite-ist-leer)
 
-### Nach einer Neuinstallation wird mein Funkmodul nicht erkannt
+### Nach einer Neuinstallation wird mein Funkmodul nicht erkannt (nur alte Installationen)
 **Ursache**: Sie haben wahrscheinlich vorher Homematic-IP Modul aktiviert, bzw. hatte RaspberryMatic auf dem Raspi betrieben. Dadurch wurde die FW des Moduls auf die Version 2.x.x aktualisiert (mit Homematic-IP Support).
 
 **Lösung** Führen Sie die Installation des Funk-Moduls mit **-f** Switch aus, sowie aktivieren Sie im Anschluss das Homematic-IP Modul.
@@ -19,10 +19,10 @@
 **Problem** Nach dem Start der GUI kommt nach einiger Zeit die Fehlermeldung dass VirtualDevices bzw. HmIP-RF Dienst nicht erreichbar wäre.
 
 **Lösung**
-Diese Dienste wurde in der Firmware ab 2.17.x mit der Unterstützung von Homematic-IP eingefügt, welche von YAHM zum aktuellen Zeitpunkt nicht unterstützt wird. Deswegen ist es notwendig den Dienst Homematic-IP im YAHM zu deaktivieren.
+Diese Dienste wurde in der Firmware ab 2.17.x mit der Unterstützung von Homematic-IP eingefügt, bitte prüfen Sie ob das Modul pivccu-driver oder bei der älteren Versionen von YAHM das Modul homematic-ip aktiviert wurde
 
 ```
-sudo yahm-module -f -m homematic-ip disable
+sudo yahm-module -m pivccu-driver enable
 ```
 
 ### "Allgemeine Einstellungen" lässt sich nicht öffnen
@@ -37,7 +37,7 @@ Dieser Fehler kommt, beim fehlerhaften Download der HMServer.jar Datei im Zuge v
 Beim Klick auf die Systemsteuerung-Seite "Zentralen-Wartung" wird das Hintergrund ausgegraut, es öffnet sich jedoch kein Dialog.
 
 **Lösung**
-Fehler tritt auf, wenn die Datei /var/ids nicht vorhanden ist.
+Fehler tritt auf, wenn die Datei /var/ids im Container nicht vorhanden ist.
 
 * yahm-ctl join
 * vi /etc/init.d/S50eq3configd
@@ -66,7 +66,7 @@ Alle Logs die im Zuge von **quickinstall** generiert werden, befinden sich unter
 ### Wo finde ich die Boot Logs/Meldungen
 Alle Boot-Logs befinden sich im _**/var/log/yahm/**_ Verzeichnis in der Datei {NAME}_console.log. wobei {NAME} für den Namen des Containers steht (-n Flag)
 
-### Nach apt-get upgrade funktioniert Funkmodul nicht mehr und /dev/ttyAMA0 ist verschwunden
+### Nach apt-get upgrade funktioniert Funkmodul nicht mehr und /dev/ttyAMA0 ist verschwunden (FW unter 2.0.0)
 **Lösung** in /boot/config folgenden Eintrag hinzufügen, bzw. anpassen **enable_uart=1**
 
 ### HS485 oder HM Lan Gateway zeigen kein Status an, Geräte-Einstellungen Seite ist leer
